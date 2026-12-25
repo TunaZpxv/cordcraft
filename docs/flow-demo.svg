@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" height="auto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#14161f"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64D2FF"/>
+      <stop offset="50%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#BF5AF2"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .card { fill: #1c1d26; stroke: rgba(255,255,255,0.14); stroke-width: 1.5; rx: 16; }
+      .title { fill: #f5f5f7; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-size: 14px; font-weight: 600; }
+      .sub { fill: rgba(245,245,247,0.6); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 11px; }
+      .wire { fill: none; stroke: rgba(255,255,255,0.18); stroke-width: 3; }
+      .wire-anim { fill: none; stroke: url(#pulse); stroke-width: 3.5; stroke-dasharray: 14 14; animation: flow 1.1s linear infinite; filter: url(#glow); }
+      @keyframes flow { from { stroke-dashoffset: 56; } to { stroke-dashoffset: 0; } }
+      @keyframes pulseCard { 0%, 100% { stroke: rgba(255,255,255,0.14); } 50% { stroke: #64D2FF; } }
+      .c1 { animation: pulseCard 3.2s ease-in-out infinite 0s; }
+      .c2 { animation: pulseCard 3.2s ease-in-out infinite 0.8s; }
+      .c3 { animation: pulseCard 3.2s ease-in-out infinite 1.6s; }
+      .c4 { animation: pulseCard 3.2s ease-in-out infinite 2.4s; }
+    </style>
+  </defs>
+
+  <rect width="960" height="320" rx="22" fill="url(#bg)"/>
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <path d="M0 64H960M0 128H960M0 192H960M0 256H960"/>
+    <path d="M120 0V320M240 0V320M360 0V320M480 0V320M600 0V320M720 0V320M840 0V320"/>
+  </g>
+
+  <text x="480" y="38" text-anchor="middle" fill="#64D2FF" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">
+    LIVE SIGNAL FLOW • NO-CODE DISCORD + AI &amp; MCP
+  </text>
+
+  <!-- Animated Wires -->
+  <path d="M225 165 C255 165, 255 165, 280 165" class="wire"/>
+  <path d="M225 165 C255 165, 255 165, 280 165" class="wire-anim"/>
+
+  <path d="M465 165 C495 165, 495 110, 520 110" class="wire"/>
+  <path d="M465 165 C495 165, 495 110, 520 110" class="wire-anim"/>
+
+  <path d="M465 165 C495 165, 495 225, 520 225" class="wire"/>
+  <path d="M465 165 C495 165, 495 225, 520 225" class="wire-anim"/>
+
+  <path d="M705 110 C730 110, 730 165, 755 165" class="wire"/>
+  <path d="M705 110 C730 110, 730 165, 755 165" class="wire-anim"/>
+
+  <!-- Card 1: Trigger -->
+  <g transform="translate(40, 118)">
+    <rect width="185" height="94" class="card c1"/>
+    <rect width="185" height="32" rx="16" fill="rgba(255,159,10,0.16)"/>
+    <text x="16" y="21" class="title" fill="#FF9F0A">⚡ /hunt Komutu</text>
+    <text x="16" y="56" class="sub">Tetikleyici</text>
+    <text x="16" y="76" class="sub" fill="#ffffff">Oyuncu ormana çıkar</text>
+  </g>
+
+  <!-- Card 2: Logic -->
+  <g transform="translate(280, 118)">
+    <rect width="185" height="94" class="card c2"/>
+    <rect width="185" height="32" rx="16" fill="rgba(10,132,255,0.16)"/>
+    <text x="16" y="21" class="title" fill="#64D2FF">🎲 %60 Şans Zarı</text>
+    <text x="16" y="56" class="sub">Mantık Kapısı</text>
+    <text x="16" y="76" class="sub" fill="#30D158">Tuttu / Tutmadı ayrımı</text>
+  </g>
+
+  <!-- Card 3A: Economy -->
+  <g transform="translate(520, 62)">
+    <rect width="185" height="94" class="card c3"/>
+    <rect width="185" height="32" rx="16" fill="rgba(48,209,88,0.16)"/>
+    <text x="16" y="21" class="title" fill="#30D158">💰 +80 Altın &amp; XP</text>
+    <text x="16" y="56" class="sub">RPG &amp; Ekonomi</text>
+    <text x="16" y="76" class="sub" fill="#ffffff">Altın Tilki yakalandı!</text>
+  </g>
+
+  <!-- Card 3B: AI & MCP -->
+  <g transform="translate(520, 178)">
+    <rect width="185" height="94" class="card c4"/>
+    <rect width="185" height="32" rx="16" fill="rgba(191,90,242,0.18)"/>
+    <text x="16" y="21" class="title" fill="#E0AAFF">🧠 AI &amp; MCP Beyni</text>
+    <text x="16" y="56" class="sub">Ollama • Claude • Gemini</text>
+    <text x="16" y="76" class="sub" fill="#ffffff">MCP araçlarıyla cevap</text>
+  </g>
+
+  <!-- Card 4: Discord Output -->
+  <g transform="translate(755, 118)">
+    <rect width="170" height="94" class="card c4"/>
+    <rect width="170" height="32" rx="16" fill="rgba(88,101,242,0.22)"/>
+    <text x="14" y="21" class="title" fill="#b8c0ff">✨ Discord Embed</text>
+    <text x="14" y="56" class="sub">Canlı Yanıt</text>
+    <text x="14" y="76" class="sub" fill="#30D158">● Bot Çevrimiçi</text>
+  </g>
+
+  <text x="480" y="300" text-anchor="middle" fill="rgba(255,255,255,0.45)" font-family="-apple-system, sans-serif" font-size="11.5">
+    CordCraft — Drag &amp; Connect 42 Visual Blocks • macOS Keychain Security • MIT Open Source
+  </text>
+</svg>

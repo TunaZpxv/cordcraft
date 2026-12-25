@@ -1,7 +1,37 @@
-# CordCraft
+<p align="center">
+  <img src="docs/hero-banner.jpg" alt="CordCraft — Modern Apple macOS Discord Bot Studio" width="100%" />
+</p>
 
-**Modern Apple tarzında, kodsuz (no-code) ve çift yönlü AI + MCP destekli macOS Discord Bot Stüdyosu.**  
-*(A Modern Apple-styled, no-code macOS Discord Bot Builder with multi-provider AI and bidirectional MCP support.)*
+<h1 align="center">CordCraft</h1>
+
+<p align="center">
+  <strong>Modern Apple tarzında, kodsuz (no-code) ve çift yönlü AI + MCP destekli macOS Discord Bot Stüdyosu.</strong><br/>
+  <em>A Modern Apple-styled, no-code macOS Discord Bot Builder with Multi-AI & bidirectional MCP support.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-macOS-black?style=flat-square&logo=apple" alt="macOS" />
+  <img src="https://img.shields.io/badge/Tauri-v2-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri v2" />
+  <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.js" />
+  <img src="https://img.shields.io/badge/MCP-Ready-BF5AF2?style=flat-square" alt="MCP Ready" />
+  <img src="https://img.shields.io/badge/License-MIT-30D158?style=flat-square" alt="MIT License" />
+</p>
+
+---
+
+## ⚡ Canlı Akış Önizlemesi (Animated Flow Preview)
+
+<p align="center">
+  <img src="docs/flow-demo.svg" alt="CordCraft Live Signal Flow Animation" width="100%" />
+</p>
+
+## 🖥️ Uygulama Ekran Görüntüsü (Screenshot)
+
+<p align="center">
+  <img src="docs/app-screenshot.png" alt="CordCraft App Screenshot" width="100%" />
+</p>
+
+---
 
 ## ✨ Özellikler (Features)
 
