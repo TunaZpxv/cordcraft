@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+bot-runner/node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# OS & Logs
+.DS_Store
+*.log
+.env
+.env.*
